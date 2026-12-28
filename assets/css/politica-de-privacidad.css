@@ -1,0 +1,70 @@
+.section-1 {
+  border-color: rgba(0, 0, 0, 0);
+}
+.text-1.text {
+  color: rgb(88, 88, 90) !important;
+}
+.text-1 {
+  font-weight: 700;
+  font-size: 43px;
+}
+.toggle-0.toggle h5,
+.toggle-1.toggle h5,
+.toggle-2.toggle h5,
+.toggle-3.toggle h5,
+.toggle-4.toggle h5,
+.toggle-5.toggle h5,
+.toggle-6.toggle h5,
+.toggle-7.toggle h5,
+.toggle-8.toggle h5,
+.toggle-9.toggle h5,
+.toggle-10.toggle h5,
+.toggle-11.toggle h5 {
+  font-weight: 700;
+}
+.toggle-0.toggle,
+.toggle-1.toggle,
+.toggle-2.toggle,
+.toggle-3.toggle,
+.toggle-4.toggle,
+.toggle-5.toggle,
+.toggle-6.toggle,
+.toggle-7.toggle,
+.toggle-8.toggle,
+.toggle-9.toggle,
+.toggle-10.toggle,
+.toggle-11.toggle {
+  background-color: rgb(255, 255, 255);
+  padding-right: 30px !important;
+  padding-left: 30px !important;
+  margin-bottom: 2.4% !important;
+}
+.module.toggle-0.toggle,
+.module.toggle-1.toggle,
+.module.toggle-2.toggle,
+.module.toggle-3.toggle,
+.module.toggle-4.toggle,
+.module.toggle-5.toggle,
+.module.toggle-6.toggle,
+.module.toggle-7.toggle,
+.module.toggle-8.toggle,
+.module.toggle-9.toggle,
+.module.toggle-10.toggle,
+.module.toggle-11.toggle {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.toggle-0,
+.toggle-1,
+.toggle-2,
+.toggle-3,
+.toggle-4,
+.toggle-5,
+.toggle-6,
+.toggle-7,
+.toggle-8,
+.toggle-9,
+.toggle-10,
+.toggle-11 {
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 2px 70px 0px !important;
+}

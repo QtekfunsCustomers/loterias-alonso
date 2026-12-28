@@ -1,0 +1,35 @@
+.text-1 {
+  font-weight: 700;
+  font-size: 29px;
+}
+.text-2 {
+  font-size: 18px;
+}
+.toggle-0.toggle h5,
+.toggle-1.toggle h5,
+.toggle-3.toggle h5,
+.toggle-4.toggle h5,
+.toggle-5.toggle h5 {
+  font-weight: 700;
+}
+.toggle-0.toggle,
+.toggle-1.toggle,
+.toggle-3.toggle,
+.toggle-4.toggle,
+.toggle-5.toggle {
+  background-color: rgb(255, 255, 255);
+  padding-right: 30px !important;
+  padding-left: 30px !important;
+  margin-bottom: 2.4% !important;
+}
+.module.toggle-0.toggle,
+.module.toggle-1.toggle,
+.module.toggle-3.toggle,
+.module.toggle-4.toggle,
+.module.toggle-5.toggle {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.toggle-0, .toggle-1, .toggle-3, .toggle-4, .toggle-5 {
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 2px 70px 0px !important;
+}

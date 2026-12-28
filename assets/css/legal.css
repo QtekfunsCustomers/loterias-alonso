@@ -1,0 +1,88 @@
+@font-face {
+  font-family: ETmodules;
+  font-display: block;
+  src: url("/assets/fonts/iconos-base.woff") format("woff"), url("/assets/fonts/iconos-base.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+.toggle-content, .toggle-title {
+  overflow-wrap: break-word;
+}
+.toggle {
+  border: 1px solid rgb(217, 217, 217);
+}
+.toggle-close {
+  background-color: rgb(244, 244, 244);
+  padding: 20px;
+}
+.toggle-close .toggle-content {
+  display: none;
+}
+.toggle .toggle-title, .toggle h5.toggle-title {
+  cursor: pointer;
+  position: relative;
+  padding: 0px 50px 0px 0px;
+}
+.toggle-close .toggle-title, .toggle-close h5.toggle-title {
+  color: rgb(102, 102, 102);
+}
+.toggle-title::before {
+  content: "";
+  position: absolute;
+  right: 0px;
+  font-size: 16px;
+  color: rgb(204, 204, 204);
+  top: 50%;
+  margin-top: -0.5em;
+}
+.toggle .toggle-title::before {
+  right: 0px;
+  left: auto;
+}
+.toggle-content {
+  padding-top: 20px;
+  position: relative;
+}
+.toggle-content p:last-of-type {
+  padding-bottom: 0px;
+}
+details.toggle > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+}
+details.toggle > summary::-webkit-details-marker {
+  display: none;
+}
+details.toggle > summary:focus-visible {
+  outline: 2px solid rgb(25, 41, 137);
+  outline-offset: 4px;
+}
+details.toggle > .toggle-content {
+  display: block;
+}
+details.toggle[open] {
+  background-color: rgb(255, 255, 255);
+}
+details.toggle[open] .toggle-title {
+  color: rgb(51, 51, 51);
+}
+details.toggle[open] .toggle-title::before {
+  content: "";
+}
+div.section.section-0 {
+  background-blend-mode: overlay;
+  background-image: url("/assets/img/fondo-geometrico.jpg") !important;
+}
+.section-0.section {
+  padding-top: 1vw;
+  padding-bottom: 3vw;
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+.text-0.text {
+  color: rgb(255, 255, 255) !important;
+}
+.text-0 {
+  font-size: 58px;
+  margin-right: 56px !important;
+}

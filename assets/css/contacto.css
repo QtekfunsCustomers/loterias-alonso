@@ -1,0 +1,435 @@
+@font-face {
+  font-family: magno;
+  src: url("/assets/fonts/magno.woff2") format("woff2"), url("/assets/fonts/magno.woff") format("woff");
+  font-display: auto;
+}
+@font-face {
+  font-family: ETmodules;
+  font-display: block;
+  src: url("/assets/fonts/iconos-all.woff") format("woff"), url("/assets/fonts/iconos-all.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@media (min-width: 981px) {
+  .gutters1 .column, .gutters1.row .column {
+    margin-right: 0px;
+  }
+  .gutters1 .column-1-3, .gutters1.row .column-1-3 {
+    width: 33.3333%;
+  }
+  .gutters1 .column-1-3 .module,
+  .gutters1.row .column-1-3 .module {
+    margin-bottom: 0px;
+  }
+}
+
+@media (max-width: 980px) {
+  .gutters1 .column,
+  .gutters1 .column .module,
+  .gutters1.row .column,
+  .gutters1.row .column .module {
+    margin-bottom: 0px;
+  }
+}
+
+@media (max-width: 767px) {
+  .gutters1 .column,
+  .gutters1 .column .module,
+  .gutters1.row .column,
+  .gutters1.row .column .module {
+    margin-bottom: 0px;
+  }
+}
+
+@media (max-width: 479px) {
+  .gutters1 .column, .gutters1.row .column {
+    margin: 0px !important;
+  }
+  .gutters1 .column .module, .gutters1.row .column .module {
+    margin-bottom: 0px;
+  }
+}
+
+.animated {
+  opacity: 0;
+  animation-duration: 1s;
+  animation-fill-mode: both !important;
+}
+.with-border .icon, .with-border .image-wrap {
+  border: 0px solid rgb(51, 51, 51);
+}
+.blurb-content {
+  max-width: 550px;
+  margin: 0px auto;
+  position: relative;
+  text-align: center;
+  overflow-wrap: break-word;
+  width: 100%;
+}
+.blurb.text-align-center .blurb-content .blurb-container {
+  text-align: center;
+}
+.blurb-content p:last-of-type {
+  padding-bottom: 0px;
+}
+.blurb .image-wrap {
+  display: block;
+  margin: auto;
+}
+.main-blurb-image {
+  display: inline-block;
+  margin-bottom: 30px;
+  line-height: 0;
+  max-width: 100%;
+}
+.waypoint.animation-off,
+.waypoint:not(.counters).animation-off,
+.animation-off {
+  opacity: 1;
+}
+@media (max-width: 980px) {
+  .waypoint.animation-off-tablet,
+  .waypoint:not(.counters).animation-off-tablet,
+  .animation-off-tablet {
+    opacity: 1;
+    animation: auto ease 0s 1 normal none running none;
+  }
+}
+
+@media (max-width: 767px) {
+  .waypoint.animation-off-phone,
+  .waypoint:not(.counters).animation-off-phone,
+  .animation-off-phone {
+    opacity: 1;
+    animation: auto ease 0s 1 normal none running none;
+  }
+}
+
+.code-inner {
+  position: relative;
+}
+@font-face {
+  font-family: magno;
+  font-style: normal;
+  font-weight: 400;
+  font-display: fallback;
+  src: url("/assets/fonts/magno.woff2") format("woff2");
+}
+.titulo-fluido {
+  font-size: var(--e);
+}
+@media (max-width: 980px) {
+  .titulo-fluido {
+    font-size: var(--t);
+  }
+}
+
+@media (max-width: 767px) {
+  .titulo-fluido {
+    font-size: var(--m);
+  }
+}
+
+@media (min-width: 768px) and (max-width: 980px) {
+  .trescolumnas {
+    display: inline-block;
+    max-width: 33%;
+  }
+}
+
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u-w4BMUTPHjxsIPx-mPCc.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI9w2_FQfo.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAUi-v.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_FQfo.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI3wi_FQfo.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHh30AUi-v.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwaPHA.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjxAwWw.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwaPHA.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwaPHA.ttf") format("truetype");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u-w4BMUTPHjxsIPx-mPCQ&skey=3404b88e33a27f67&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u_w4BMUTPHjxsI9w2_FQfr&skey=8107d606b7e3d38e&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u8w4BMUTPHjxsAUi-s&skey=51512958f8cff7a8&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u_w4BMUTPHjxsI5wq_FQfr&skey=5334e9c0b67702e2&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u_w4BMUTPHjxsI3wi_FQfr&skey=4066143815f8bfc2&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u8w4BMUTPHh30AUi-s&skey=cfa1ba7b04a1ba34&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u9w4BMUTPHh7USSwaPHw&skey=91f32e07d083dd3a&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6uyw4BMUTPHjxAwWA&skey=2d58b92a99e1c086&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u9w4BMUTPHh6UVSwaPHw&skey=3480a19627739c0d&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/l/font?kit=S6u9w4BMUTPHh50XSwaPHw&skey=d01acf708cb3b73b&v=v25") format("woff");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u-w4BMUTPHjxsIPx-mPCI.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI9w2_FQft.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAUi-q.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_FQft.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI3wi_FQft.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHh30AUi-q.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwaPGQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjxAwXg.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwaPGQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwaPGQ.woff2") format("woff2");
+}
+div.section.section-0 {
+  background-blend-mode: multiply;
+  background-image: linear-gradient(rgba(51, 45, 44, 0.49) 0%, rgba(51, 45, 44, 0.49) 100%), url("/assets/img/administracion.jpg") !important;
+}
+.section-0.section {
+  padding-top: 4.3%;
+  padding-bottom: 7%;
+  background-color: inherit !important;
+}
+.text-0 {
+  margin-right: 56px !important;
+}
+.section-1 {
+  border-style: none;
+}
+.section-1.section {
+  padding-top: 59px;
+  padding-bottom: 29px;
+}
+.row-1 {
+  background-color: rgb(255, 255, 255);
+  border-radius: 15px;
+  overflow: hidden;
+  border-top-width: 18px;
+  border-color: rgb(25, 41, 137);
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 18px 0px;
+}
+.row-1 {
+  max-width: 1440px;
+}
+.blurb-0.blurb .module-header,
+.blurb-1.blurb .module-header,
+.blurb-2.blurb .module-header {
+  font-family: Lato, Helvetica, Arial, Lucida, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 15px;
+  letter-spacing: 1px;
+  line-height: 1.4em;
+}
+.blurb-1.blurb p, .blurb-2.blurb p {
+  line-height: 1.6em;
+}
+.blurb-0.blurb, .blurb-1.blurb, .blurb-2.blurb {
+  font-family: Lato, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  line-height: 1.6em;
+  color: rgb(137, 143, 153) !important;
+}
+.blurb-0 .icon {
+  color: rgb(255, 255, 255);
+  font-family: ETmodules !important;
+  font-weight: 400 !important;
+}
+.blurb-1 .icon, .blurb-2 .icon {
+  color: rgb(25, 41, 137);
+  font-family: ETmodules !important;
+  font-weight: 400 !important;
+}
+.blurb-2 .blurb-content {
+  max-width: 643px;
+}
+.column-1, .column-2, .column-3 {
+  padding-right: 40px;
+  padding-left: 40px;
+}
+@media only screen and (max-width: 980px) {
+  .row-0 {
+    width: 90%;
+  }
+  .row-1 {
+    border-top-width: 18px;
+  }
+  .row-1 {
+    width: 95%;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .text-0 {
+    margin-right: 0px !important;
+  }
+  .row-1 {
+    border-top-width: 18px;
+  }
+}
