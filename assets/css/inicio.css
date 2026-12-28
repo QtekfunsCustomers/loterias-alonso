@@ -213,10 +213,6 @@
   src: url("/assets/fonts/magno.woff2") format("woff2"), url("/assets/fonts/magno.woff") format("woff");
   font-display: auto;
 }
-@keyframes fadeBottom {
-  0%{opacity: 0; transform: translateY(10%);}
-  100%{opacity: 1; transform: translateY(0px);}
-}
 @font-face {
   font-family: ETmodules;
   font-display: block;

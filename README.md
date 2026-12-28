@@ -6,7 +6,7 @@ Sitio web estático de Loterías Alonso, Administración Nº 419 de Madrid. No n
 
 - `index.html` y `<página>/index.html`: una carpeta por página.
 - `404.html`: página de error.
-- `assets/css/sitio.css`: estilos comunes. `juegos.css` y `legal.css` se comparten entre las páginas de cada grupo y cada página puede tener su propia hoja.
+- `assets/css/sitio.css`: estilos comunes. `legal.css` lo comparten las dos páginas legales y cada página puede tener su propia hoja.
 - `assets/js/sitio.js`: menú móvil y aviso de cookies.
 - `assets/img/` y `assets/fonts/`: imágenes y fuentes.
 - `netlify.toml`: redirecciones, cabeceras de seguridad y caché.

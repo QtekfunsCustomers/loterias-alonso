@@ -17,34 +17,72 @@
   status = 301
   force  = true
 
-# Clean URLs: /page/ → /page/index.html (Netlify handles this by default,
-# but explicit rule avoids ambiguity when DNS switches)
-[[redirects]]
-  from   = "/resultados"
-  to     = "/resultados/"
-  status = 301
-
-# Archivos del repositorio que no forman parte de la web
 [[redirects]]
   from   = "/README.md"
   to     = "/404.html"
   status = 404
   force  = true
 
+# Páginas retiradas
+[[redirects]]
+  from   = "/bonoloto/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/el-gordo/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/euromillones/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/la-primitiva/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/la-quiniela/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/loteria-nacional-j/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/loteria-nacional-s/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/loteria-navidad/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/resultados/*"
+  to     = "/"
+  status = 301
+
 # Direcciones de la versión anterior del sitio
 [[redirects]]
   from   = "/index0721.html"
-  to     = "/resultados/"
+  to     = "/"
   status = 301
 
 [[redirects]]
   from   = "/index2cc4.html"
-  to     = "/el-gordo/"
+  to     = "/"
   status = 301
 
 [[redirects]]
   from   = "/index527a.html"
-  to     = "/la-quiniela/"
+  to     = "/"
   status = 301
 
 [[redirects]]
@@ -54,12 +92,12 @@
 
 [[redirects]]
   from   = "/index6028.html"
-  to     = "/loteria-navidad/"
+  to     = "/"
   status = 301
 
 [[redirects]]
   from   = "/index6215.html"
-  to     = "/euromillones/"
+  to     = "/"
   status = 301
 
 [[redirects]]
@@ -69,7 +107,7 @@
 
 [[redirects]]
   from   = "/index92c3.html"
-  to     = "/loteria-nacional-s/"
+  to     = "/"
   status = 301
 
 [[redirects]]
@@ -79,17 +117,17 @@
 
 [[redirects]]
   from   = "/indexb648.html"
-  to     = "/loteria-nacional-j/"
+  to     = "/"
   status = 301
 
 [[redirects]]
   from   = "/indexc052.html"
-  to     = "/la-primitiva/"
+  to     = "/"
   status = 301
 
 [[redirects]]
   from   = "/indexf065.html"
-  to     = "/bonoloto/"
+  to     = "/"
   status = 301
 
 [[redirects]]
@@ -102,7 +140,7 @@
 # ─────────────────────────────────────────────
 
 # Security headers for every URL. The path must be "/*": "/*.html" does not
-# match clean URLs such as "/" or "/bonoloto/".
+# match clean URLs such as "/" or "/contacto/".
 [[headers]]
   for = "/*"
   [headers.values]
