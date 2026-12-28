@@ -28,26 +28,16 @@
 # Security & cache headers
 # ─────────────────────────────────────────────
 
-# HTML pages — no cache, security headers
+# Security headers for every URL. The path must be "/*": "/*.html" does not
+# match clean URLs such as "/" or "/bonoloto/".
 [[headers]]
-  for = "/*.html"
+  for = "/*"
   [headers.values]
-    X-Frame-Options            = "SAMEORIGIN"
+    X-Frame-Options            = "DENY"
     X-Content-Type-Options     = "nosniff"
     Referrer-Policy            = "strict-origin-when-cross-origin"
     Permissions-Policy         = "camera=(), microphone=(), geolocation=()"
-    Content-Security-Policy    = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; frame-src https://www.google.com; connect-src 'self' https://formspree.io; form-action https://formspree.io;"
-    Cache-Control              = "no-cache, must-revalidate"
-
-# Catch-all for subdirectory index pages
-[[headers]]
-  for = "/*/index.html"
-  [headers.values]
-    X-Frame-Options            = "SAMEORIGIN"
-    X-Content-Type-Options     = "nosniff"
-    Referrer-Policy            = "strict-origin-when-cross-origin"
-    Permissions-Policy         = "camera=(), microphone=(), geolocation=()"
-    Cache-Control              = "no-cache, must-revalidate"
+    Content-Security-Policy    = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
 
 # CSS — long-term cache (content-hashed filenames in wp-content)
 [[headers]]
