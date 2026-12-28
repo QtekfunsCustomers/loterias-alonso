@@ -243,9 +243,6 @@
   font-display: swap;
   src: url("https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4i.woff2") format("woff2");
 }
-.lazyload {
-  max-width: 100%;
-}
 a,
 b,
 body,
@@ -757,15 +754,6 @@ img {
   }
 }
 
-.lazyload {
-  --smush-placeholder-width: 100px;
-  --smush-placeholder-aspect-ratio: 1/1;
-  width: var(--smush-image-width, var(--smush-placeholder-width)) !important;
-  aspect-ratio: var(--smush-image-aspect-ratio, var(--smush-placeholder-aspect-ratio)) !important;
-}
-.lazyload {
-  opacity: 0;
-}
 #footer-info, #footer-info a {
   color: rgb(255, 255, 255);
 }
