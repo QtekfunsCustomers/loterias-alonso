@@ -24,6 +24,79 @@
   to     = "/resultados/"
   status = 301
 
+# Archivos del repositorio que no forman parte de la web
+[[redirects]]
+  from   = "/README.md"
+  to     = "/404.html"
+  status = 404
+  force  = true
+
+# Direcciones de la versión anterior del sitio
+[[redirects]]
+  from   = "/index0721.html"
+  to     = "/resultados/"
+  status = 301
+
+[[redirects]]
+  from   = "/index2cc4.html"
+  to     = "/el-gordo/"
+  status = 301
+
+[[redirects]]
+  from   = "/index527a.html"
+  to     = "/la-quiniela/"
+  status = 301
+
+[[redirects]]
+  from   = "/index5c36.html"
+  to     = "/historia/"
+  status = 301
+
+[[redirects]]
+  from   = "/index6028.html"
+  to     = "/loteria-navidad/"
+  status = 301
+
+[[redirects]]
+  from   = "/index6215.html"
+  to     = "/euromillones/"
+  status = 301
+
+[[redirects]]
+  from   = "/index8cd4.html"
+  to     = "/contacto/"
+  status = 301
+
+[[redirects]]
+  from   = "/index92c3.html"
+  to     = "/loteria-nacional-s/"
+  status = 301
+
+[[redirects]]
+  from   = "/indexaca3.html"
+  to     = "/politica-de-cookies/"
+  status = 301
+
+[[redirects]]
+  from   = "/indexb648.html"
+  to     = "/loteria-nacional-j/"
+  status = 301
+
+[[redirects]]
+  from   = "/indexc052.html"
+  to     = "/la-primitiva/"
+  status = 301
+
+[[redirects]]
+  from   = "/indexf065.html"
+  to     = "/bonoloto/"
+  status = 301
+
+[[redirects]]
+  from   = "/indexfc84.html"
+  to     = "/politica-de-privacidad/"
+  status = 301
+
 # ─────────────────────────────────────────────
 # Security & cache headers
 # ─────────────────────────────────────────────
@@ -37,53 +110,17 @@
     X-Content-Type-Options     = "nosniff"
     Referrer-Policy            = "strict-origin-when-cross-origin"
     Permissions-Policy         = "camera=(), microphone=(), geolocation=()"
-    Content-Security-Policy    = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+    Content-Security-Policy    = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
 
-# CSS — long-term cache (content-hashed filenames in wp-content)
+# Fuentes: no cambian nunca
 [[headers]]
-  for = "/wp-content/**/*.css"
+  for = "/assets/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Fonts — long-term cache
+# Imágenes: 30 días. CSS y JS usan la revalidación por defecto de Netlify,
+# porque sus nombres no llevan huella y un cambio debe verse al publicar.
 [[headers]]
-  for = "/wp-content/**/*.woff2"
+  for = "/assets/img/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/wp-content/**/*.woff"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/wp-content/**/*.ttf"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-# Images — 1 year cache
-[[headers]]
-  for = "/wp-content/**/*.jpg"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/wp-content/**/*.png"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/wp-content/**/*.svg"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/wp-content/**/*.gif"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-# JS files
-[[headers]]
-  for = "/wp-content/**/*.js"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=2592000"
