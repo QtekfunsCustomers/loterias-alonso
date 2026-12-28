@@ -118,7 +118,7 @@ div.section.section-0 {
   text-align: center;
 }
 div.section.section-2 {
-  background-blend-mode: multiply;
+  background-color: #192989;
 }
 .section-2.section {
   padding-top: 0px;
@@ -187,5 +187,25 @@ div.section.section-2 {
   }
   .text-5 {
     margin-top: 25px !important;
+  }
+}
+
+/* Carteles de premios: dos por fila en tableta y escritorio, uno en móvil */
+.row-3 .image-wrap img, .row-4 .image-wrap img {
+  width: 100%;
+  height: auto;
+}
+@media (min-width: 768px) {
+  .row-3, .row-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  .row-3::after, .row-4::after {
+    display: none;
+  }
+  .row-3 .column.column-1-4, .row-4 .column.column-1-4 {
+    width: 100% !important;
+    margin: 0 !important;
   }
 }
